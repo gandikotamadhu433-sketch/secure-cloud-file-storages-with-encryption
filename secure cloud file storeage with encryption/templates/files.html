@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stored Files</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; margin-top:50px;">
+
+    <h1>🔒 Encrypted Files</h1>
+
+    {% if files %}
+
+        {% for file in files %}
+
+            <p>
+                {{ file }}
+
+                <a href="/download/{{ file }}">
+                    <button>
+                        Download & Decrypt
+                    </button>
+                </a>
+            </p>
+
+        {% endfor %}
+
+    {% else %}
+
+        <h3>No files uploaded yet.</h3>
+
+    {% endif %}
+
+    <br>
+
+    <a href="/">
+        <button>Upload Another File</button>
+    </a>
+
+</body>
+</html>

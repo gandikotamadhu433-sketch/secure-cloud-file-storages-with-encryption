@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Cloud File Storage</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; margin-top:100px;">
+
+    <h1>🔐 Secure Cloud File Storage</h1>
+
+    <h3>Upload your file securely with encryption</h3>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <input type="file" name="file" required>
+
+        <br><br>
+
+        <button type="submit">
+            Upload and Encrypt
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/files">
+        <button>View Stored Files</button>
+    </a>
+
+</body>
+</html>
